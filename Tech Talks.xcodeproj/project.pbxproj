@@ -1,0 +1,580 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		6A0CE0872E5D8BC500DB7B5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A0CE06D2E5D8BC400DB7B5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A0CE0742E5D8BC400DB7B5F;
+			remoteInfo = "Tech Talks";
+		};
+		6A0CE0912E5D8BC500DB7B5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A0CE06D2E5D8BC400DB7B5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A0CE0742E5D8BC400DB7B5F;
+			remoteInfo = "Tech Talks";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6A0CE0752E5D8BC400DB7B5F /* Tech Talks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tech Talks.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A0CE0862E5D8BC500DB7B5F /* Tech TalksTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Tech TalksTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A0CE0902E5D8BC500DB7B5F /* Tech TalksUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Tech TalksUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6A0CE0982E5D8BC500DB7B5F /* Exceptions for "Tech Talks" folder in "Tech Talks" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6A0CE0742E5D8BC400DB7B5F /* Tech Talks */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6A0CE0772E5D8BC400DB7B5F /* Tech Talks */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6A0CE0982E5D8BC500DB7B5F /* Exceptions for "Tech Talks" folder in "Tech Talks" target */,
+			);
+			path = "Tech Talks";
+			sourceTree = "<group>";
+		};
+		6A0CE0892E5D8BC500DB7B5F /* Tech TalksTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Tech TalksTests";
+			sourceTree = "<group>";
+		};
+		6A0CE0932E5D8BC500DB7B5F /* Tech TalksUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Tech TalksUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6A0CE0722E5D8BC400DB7B5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0CE0832E5D8BC500DB7B5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0CE08D2E5D8BC500DB7B5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6A0CE06C2E5D8BC400DB7B5F = {
+			isa = PBXGroup;
+			children = (
+				6A0CE0772E5D8BC400DB7B5F /* Tech Talks */,
+				6A0CE0892E5D8BC500DB7B5F /* Tech TalksTests */,
+				6A0CE0932E5D8BC500DB7B5F /* Tech TalksUITests */,
+				6A0CE0762E5D8BC400DB7B5F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A0CE0762E5D8BC400DB7B5F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6A0CE0752E5D8BC400DB7B5F /* Tech Talks.app */,
+				6A0CE0862E5D8BC500DB7B5F /* Tech TalksTests.xctest */,
+				6A0CE0902E5D8BC500DB7B5F /* Tech TalksUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6A0CE0742E5D8BC400DB7B5F /* Tech Talks */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A0CE0992E5D8BC500DB7B5F /* Build configuration list for PBXNativeTarget "Tech Talks" */;
+			buildPhases = (
+				6A0CE0712E5D8BC400DB7B5F /* Sources */,
+				6A0CE0722E5D8BC400DB7B5F /* Frameworks */,
+				6A0CE0732E5D8BC400DB7B5F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6A0CE0772E5D8BC400DB7B5F /* Tech Talks */,
+			);
+			name = "Tech Talks";
+			packageProductDependencies = (
+			);
+			productName = "Tech Talks";
+			productReference = 6A0CE0752E5D8BC400DB7B5F /* Tech Talks.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6A0CE0852E5D8BC500DB7B5F /* Tech TalksTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A0CE09E2E5D8BC500DB7B5F /* Build configuration list for PBXNativeTarget "Tech TalksTests" */;
+			buildPhases = (
+				6A0CE0822E5D8BC500DB7B5F /* Sources */,
+				6A0CE0832E5D8BC500DB7B5F /* Frameworks */,
+				6A0CE0842E5D8BC500DB7B5F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A0CE0882E5D8BC500DB7B5F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6A0CE0892E5D8BC500DB7B5F /* Tech TalksTests */,
+			);
+			name = "Tech TalksTests";
+			packageProductDependencies = (
+			);
+			productName = "Tech TalksTests";
+			productReference = 6A0CE0862E5D8BC500DB7B5F /* Tech TalksTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6A0CE08F2E5D8BC500DB7B5F /* Tech TalksUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A0CE0A12E5D8BC500DB7B5F /* Build configuration list for PBXNativeTarget "Tech TalksUITests" */;
+			buildPhases = (
+				6A0CE08C2E5D8BC500DB7B5F /* Sources */,
+				6A0CE08D2E5D8BC500DB7B5F /* Frameworks */,
+				6A0CE08E2E5D8BC500DB7B5F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A0CE0922E5D8BC500DB7B5F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6A0CE0932E5D8BC500DB7B5F /* Tech TalksUITests */,
+			);
+			name = "Tech TalksUITests";
+			packageProductDependencies = (
+			);
+			productName = "Tech TalksUITests";
+			productReference = 6A0CE0902E5D8BC500DB7B5F /* Tech TalksUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A0CE06D2E5D8BC400DB7B5F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					6A0CE0742E5D8BC400DB7B5F = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					6A0CE0852E5D8BC500DB7B5F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6A0CE0742E5D8BC400DB7B5F;
+					};
+					6A0CE08F2E5D8BC500DB7B5F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6A0CE0742E5D8BC400DB7B5F;
+					};
+				};
+			};
+			buildConfigurationList = 6A0CE0702E5D8BC400DB7B5F /* Build configuration list for PBXProject "Tech Talks" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6A0CE06C2E5D8BC400DB7B5F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6A0CE0762E5D8BC400DB7B5F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A0CE0742E5D8BC400DB7B5F /* Tech Talks */,
+				6A0CE0852E5D8BC500DB7B5F /* Tech TalksTests */,
+				6A0CE08F2E5D8BC500DB7B5F /* Tech TalksUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A0CE0732E5D8BC400DB7B5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0CE0842E5D8BC500DB7B5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0CE08E2E5D8BC500DB7B5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6A0CE0712E5D8BC400DB7B5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0CE0822E5D8BC500DB7B5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0CE08C2E5D8BC500DB7B5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6A0CE0882E5D8BC500DB7B5F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A0CE0742E5D8BC400DB7B5F /* Tech Talks */;
+			targetProxy = 6A0CE0872E5D8BC500DB7B5F /* PBXContainerItemProxy */;
+		};
+		6A0CE0922E5D8BC500DB7B5F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A0CE0742E5D8BC400DB7B5F /* Tech Talks */;
+			targetProxy = 6A0CE0912E5D8BC500DB7B5F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6A0CE09A2E5D8BC500DB7B5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Tech Talks/Tech_Talks.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tech Talks/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ldur.Tech-Talks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6A0CE09B2E5D8BC500DB7B5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Tech Talks/Tech_Talks.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tech Talks/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ldur.Tech-Talks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6A0CE09C2E5D8BC500DB7B5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6A0CE09D2E5D8BC500DB7B5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6A0CE09F2E5D8BC500DB7B5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ldur.Tech-TalksTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tech Talks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tech Talks";
+			};
+			name = Debug;
+		};
+		6A0CE0A02E5D8BC500DB7B5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ldur.Tech-TalksTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tech Talks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tech Talks";
+			};
+			name = Release;
+		};
+		6A0CE0A22E5D8BC500DB7B5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ldur.Tech-TalksUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Tech Talks";
+			};
+			name = Debug;
+		};
+		6A0CE0A32E5D8BC500DB7B5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5YA5U25PAV;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ldur.Tech-TalksUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Tech Talks";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6A0CE0702E5D8BC400DB7B5F /* Build configuration list for PBXProject "Tech Talks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A0CE09C2E5D8BC500DB7B5F /* Debug */,
+				6A0CE09D2E5D8BC500DB7B5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A0CE0992E5D8BC500DB7B5F /* Build configuration list for PBXNativeTarget "Tech Talks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A0CE09A2E5D8BC500DB7B5F /* Debug */,
+				6A0CE09B2E5D8BC500DB7B5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A0CE09E2E5D8BC500DB7B5F /* Build configuration list for PBXNativeTarget "Tech TalksTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A0CE09F2E5D8BC500DB7B5F /* Debug */,
+				6A0CE0A02E5D8BC500DB7B5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A0CE0A12E5D8BC500DB7B5F /* Build configuration list for PBXNativeTarget "Tech TalksUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A0CE0A22E5D8BC500DB7B5F /* Debug */,
+				6A0CE0A32E5D8BC500DB7B5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6A0CE06D2E5D8BC400DB7B5F /* Project object */;
+}
